@@ -1,4 +1,4 @@
-# AUR Package Update
+# AUR package update
 
 Custom Action for keeping an AUR package's `PKGBUILD` current.
 

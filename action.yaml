@@ -1,4 +1,4 @@
-name: AUR Package Update
+name: AUR package update
 description: Check upstream for a new release or commit and bump a PKGBUILD accordingly
 author: Sergey Kanafyev
 
